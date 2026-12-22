@@ -283,7 +283,7 @@ def main() -> int:
             "final": final,
         })
 
-    hard_path = REPO_ROOT / "data/evals/ody_v57_quick_live_search_cases_20260821/v60_container_final_event_run_20260821_2123/actual_results.json"
+    hard_path = REPO_ROOT / "data/evals/ody_v57_quick_live_search_cases_20260821/v60_container_final_event_run_20260821_2509/actual_results.json"
     hard_by_id = {str(item.get("id")): item for item in load_results(hard_path)} if hard_path.exists() else {}
 
     hard_answer_specs = [
